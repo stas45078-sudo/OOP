@@ -1,0 +1,15 @@
+C:\Лаба 10\bin\Debug\net10.0\Лаба 10.exe
+C:\Лаба 10\bin\Debug\net10.0\Лаба 10.deps.json
+C:\Лаба 10\bin\Debug\net10.0\Лаба 10.runtimeconfig.json
+C:\Лаба 10\bin\Debug\net10.0\Лаба 10.dll
+C:\Лаба 10\bin\Debug\net10.0\Лаба 10.pdb
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.AssemblyInfoInputs.cache
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.AssemblyInfo.cs
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.csproj.CoreCompileInputs.cache
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.dll
+C:\Лаба 10\obj\Debug\net10.0\refint\Лаба 10.dll
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.pdb
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.genruntimeconfig.cache
+C:\Лаба 10\obj\Debug\net10.0\ref\Лаба 10.dll
+C:\Лаба 10\obj\Debug\net10.0\Лаба 10.csproj.Up2Date
