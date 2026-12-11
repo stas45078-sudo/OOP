@@ -1,0 +1,16 @@
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.exe
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.deps.json
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.runtimeconfig.json
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.runtimeconfig.dev.json
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.dll
+C:\Лаба 11\bin\Debug\net10.0\Лаба 11.pdb
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.AssemblyInfoInputs.cache
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.AssemblyInfo.cs
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.csproj.CoreCompileInputs.cache
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.dll
+C:\Лаба 11\obj\Debug\net10.0\refint\Лаба 11.dll
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.pdb
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.genruntimeconfig.cache
+C:\Лаба 11\obj\Debug\net10.0\ref\Лаба 11.dll
+C:\Лаба 11\obj\Debug\net10.0\Лаба 11.csproj.Up2Date
